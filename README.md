@@ -71,9 +71,6 @@ Customer_Shopping_Behavior_Analysis/
 Install the required libraries:
 
 ```bash
-pip install -r requirements.txt
-```
-
 Open Jupyter Notebook:
 
 ```bash
@@ -92,4 +89,3 @@ Open the project notebook and run the cells.
 ## Author
 R. Sai Kruthika
 
-Data Analyst Aspirant
