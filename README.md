@@ -58,12 +58,11 @@ Customer_Shopping_Behavior_Analysis/
 │   └── Customer_Shopping_Behavior_Analysis.ipynb
 │
 ├── outputs/
+   ├── Age_Group.png
+   ├── Customer_Prefernces.png
+   ├── Customer_category.png
+   ├── Season_Revenue.png
    ├── category_revenue.png
-   ├── age_group_analysis.png
-   ├── payment_method.png
-   ├── seasonal_analysis.png
-   ├── customer_ratings.png
-   └── cleaned_customer_data.csv
 ```
 
 ## Installation
