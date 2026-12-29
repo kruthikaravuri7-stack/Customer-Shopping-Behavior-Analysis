@@ -24,12 +24,6 @@ This project analyzes customer shopping behavior using Python to identify purcha
 Customer Shopping Trends Dataset containing approximately 3,900 purchase records.
 
 Dataset source: https://www.kaggle.com/datasets/iamsouravbanerjee/customer-shopping-trends-dataset
-Cleaned dataset:cleaned_customer_data.csv
-Age_Grouping.png
-Customer_Prefernces.png
-Customer_category.png
-Season_Revenue.png
-category_revenue.png
 
 ## Project Workflow
 1. Dataset collection and loading.
