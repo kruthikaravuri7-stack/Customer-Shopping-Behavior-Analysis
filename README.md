@@ -64,7 +64,22 @@ Customer_Shopping_Behavior_Analysis/
    ├── Season_Revenue.png
    ├── category_revenue.png
 ```
+## Project Visualizations
 
+### 1. Age Group Analysis
+![Age Group Analysis](./Age_Group.png)
+
+### 2. Customer Preferences
+![Customer Preferences](./Customer_Preferences.png)
+
+### 3. Customer Category Analysis
+![Customer Category](./Customer_category.png)
+
+### 4. Seasonal Revenue Analysis
+![Seasonal Revenue](./Season_Revenue.png)
+
+### 5. Category Revenue Analysis
+![Category Revenue](./category_revenue.png)
 ## Installation
 
 Install the required libraries:
