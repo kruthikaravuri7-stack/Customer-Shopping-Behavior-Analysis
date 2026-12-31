@@ -70,7 +70,7 @@ Customer_Shopping_Behavior_Analysis/
 ![Age Group Analysis](./Age_Group.png)
 
 ### 2. Customer Preferences
-![Customer Preferences](./Customer_Preferences.png)
+![Customer Preferences](./Customer_Prefernces.png)
 
 ### 3. Customer Category Analysis
 ![Customer Category](./Customer_category.png)
